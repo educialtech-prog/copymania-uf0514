@@ -173,111 +173,111 @@ const MISSIONS = [
         "p": "500 documentos cotidianos",
         "a": "Offset",
         "opts": [
-          "Offset",
           "Reciclado",
-          "Marca de agua",
-          "Couché",
-          "Lucita",
+          "Cartón",
           "Gofrada",
-          "Nacarada",
-          "Papel de barba",
+          "Offset",
           "Papel de seda",
-          "Cartón"
+          "Papel de barba",
+          "Lucita",
+          "Nacarada",
+          "Marca de agua",
+          "Couché"
         ]
       },
       {
         "p": "Borradores internos",
         "a": "Reciclado",
         "opts": [
-          "Offset",
-          "Reciclado",
-          "Marca de agua",
           "Couché",
-          "Lucita",
-          "Gofrada",
-          "Nacarada",
-          "Papel de barba",
+          "Cartón",
+          "Reciclado",
           "Papel de seda",
-          "Cartón"
+          "Marca de agua",
+          "Papel de barba",
+          "Gofrada",
+          "Offset",
+          "Lucita",
+          "Nacarada"
         ]
       },
       {
         "p": "Certificados con filigrana",
         "a": "Marca de agua",
         "opts": [
-          "Offset",
-          "Reciclado",
-          "Marca de agua",
-          "Couché",
-          "Lucita",
-          "Gofrada",
-          "Nacarada",
-          "Papel de barba",
           "Papel de seda",
-          "Cartón"
+          "Nacarada",
+          "Lucita",
+          "Reciclado",
+          "Couché",
+          "Marca de agua",
+          "Cartón",
+          "Papel de barba",
+          "Gofrada",
+          "Offset"
         ]
       },
       {
         "p": "Catálogos brillantes (soporte compatible)",
         "a": "Couché",
         "opts": [
-          "Offset",
-          "Reciclado",
-          "Marca de agua",
-          "Couché",
-          "Lucita",
-          "Gofrada",
-          "Nacarada",
+          "Cartón",
           "Papel de barba",
+          "Nacarada",
+          "Couché",
+          "Gofrada",
+          "Lucita",
           "Papel de seda",
-          "Cartón"
+          "Offset",
+          "Marca de agua",
+          "Reciclado"
         ]
       },
       {
         "p": "Portadas blancas lisas",
         "a": "Lucita",
         "opts": [
-          "Offset",
-          "Reciclado",
-          "Marca de agua",
-          "Couché",
-          "Lucita",
-          "Gofrada",
-          "Nacarada",
           "Papel de barba",
+          "Marca de agua",
+          "Reciclado",
+          "Gofrada",
+          "Offset",
+          "Nacarada",
+          "Lucita",
           "Papel de seda",
-          "Cartón"
+          "Cartón",
+          "Couché"
         ]
       },
       {
         "p": "Invitaciones con relieve",
         "a": "Gofrada",
         "opts": [
-          "Offset",
           "Reciclado",
-          "Marca de agua",
+          "Cartón",
           "Couché",
-          "Lucita",
-          "Gofrada",
-          "Nacarada",
-          "Papel de barba",
           "Papel de seda",
-          "Cartón"
+          "Nacarada",
+          "Gofrada",
+          "Marca de agua",
+          "Offset",
+          "Papel de barba",
+          "Lucita"
         ]
       },
       {
         "p": "Catálogos nacarados",
         "a": "Nacarada",
         "opts": [
-          "Offset",
-          "Reciclado",
-          "Marca de agua",
-          "Couché",
+          "Papel de seda",
           "Lucita",
+          "Offset",
+          "Marca de agua",
           "Gofrada",
+          "Reciclado",
           "Nacarada",
           "Papel de barba",
-          "Papel de seda",
+          "Couché",
           "Cartón"
         ]
       },
@@ -285,48 +285,48 @@ const MISSIONS = [
         "p": "Documentos notariales duraderos",
         "a": "Papel de barba",
         "opts": [
-          "Offset",
-          "Reciclado",
-          "Marca de agua",
-          "Couché",
-          "Lucita",
-          "Gofrada",
-          "Nacarada",
           "Papel de barba",
           "Papel de seda",
-          "Cartón"
+          "Offset",
+          "Couché",
+          "Lucita",
+          "Reciclado",
+          "Gofrada",
+          "Cartón",
+          "Nacarada",
+          "Marca de agua"
         ]
       },
       {
         "p": "Proteger fotografías y grabados",
         "a": "Papel de seda",
         "opts": [
+          "Nacarada",
+          "Papel de seda",
+          "Cartón",
           "Offset",
           "Reciclado",
-          "Marca de agua",
+          "Papel de barba",
           "Couché",
           "Lucita",
           "Gofrada",
-          "Nacarada",
-          "Papel de barba",
-          "Papel de seda",
-          "Cartón"
+          "Marca de agua"
         ]
       },
       {
         "p": "Soporte rígido de 450 g/m²",
         "a": "Cartón",
         "opts": [
-          "Offset",
-          "Reciclado",
-          "Marca de agua",
           "Couché",
-          "Lucita",
-          "Gofrada",
           "Nacarada",
+          "Cartón",
+          "Marca de agua",
+          "Reciclado",
+          "Lucita",
+          "Offset",
+          "Gofrada",
           "Papel de barba",
-          "Papel de seda",
-          "Cartón"
+          "Papel de seda"
         ]
       }
     ],
@@ -340,56 +340,106 @@ const MISSIONS = [
       {
         "p": "El tóner se desprende al frotar.",
         "a": "Posible fallo del fusor; solicitar revisión autorizada.",
-        "opts": null
+        "opts": [
+          "Posible tambor OPC dañado; solicitar revisión.",
+          "Higroscopicidad; almacenar papel protegido de humedad.",
+          "Opacidad insuficiente; papel más opaco.",
+          "Posible fallo del fusor; solicitar revisión autorizada."
+        ]
       },
       {
         "p": "Manchas repetitivas.",
         "a": "Posible tambor OPC dañado; solicitar revisión.",
-        "opts": null
+        "opts": [
+          "Higroscopicidad; almacenar papel protegido de humedad.",
+          "Posible tambor OPC dañado; solicitar revisión.",
+          "Electricidad estática; revisar papel y ambiente.",
+          "Opacidad insuficiente; papel más opaco."
+        ]
       },
       {
         "p": "Hojas húmedas y curvadas.",
         "a": "Higroscopicidad; almacenar papel protegido de humedad.",
-        "opts": null
+        "opts": [
+          "Electricidad estática; revisar papel y ambiente.",
+          "Higroscopicidad; almacenar papel protegido de humedad.",
+          "Opacidad insuficiente; papel más opaco.",
+          "Cristal de exposición sucio; limpieza autorizada."
+        ]
       },
       {
         "p": "Texto visible por el reverso.",
         "a": "Opacidad insuficiente; papel más opaco.",
-        "opts": null
+        "opts": [
+          "Reducir al 71 % y revisar márgenes.",
+          "Cristal de exposición sucio; limpieza autorizada.",
+          "Opacidad insuficiente; papel más opaco.",
+          "Electricidad estática; revisar papel y ambiente."
+        ]
       },
       {
         "p": "Hojas pegadas.",
         "a": "Electricidad estática; revisar papel y ambiente.",
-        "opts": null
+        "opts": [
+          "Cristal de exposición sucio; limpieza autorizada.",
+          "Electricidad estática; revisar papel y ambiente.",
+          "Revisar resolución del original y salida.",
+          "Reducir al 71 % y revisar márgenes."
+        ]
       },
       {
         "p": "Manchas solo al fotocopiar.",
         "a": "Cristal de exposición sucio; limpieza autorizada.",
-        "opts": null
+        "opts": [
+          "Reducir al 71 % y revisar márgenes.",
+          "Cristal de exposición sucio; limpieza autorizada.",
+          "Corregir borde de volteo dúplex.",
+          "Revisar resolución del original y salida."
+        ]
       },
       {
         "p": "A3 no cabe en A4.",
         "a": "Reducir al 71 % y revisar márgenes.",
-        "opts": null
+        "opts": [
+          "Revisar resolución del original y salida.",
+          "Corregir borde de volteo dúplex.",
+          "Reducir al 71 % y revisar márgenes.",
+          "Tirada de prueba y revisión de márgenes."
+        ]
       },
       {
         "p": "Imágenes poco definidas.",
         "a": "Revisar resolución del original y salida.",
-        "opts": null
+        "opts": [
+          "Higroscopicidad; almacenar papel protegido de humedad.",
+          "Posible fallo del fusor; solicitar revisión autorizada.",
+          "Revisar resolución del original y salida.",
+          "Posible tambor OPC dañado; solicitar revisión."
+        ]
       },
       {
         "p": "Reverso invertido.",
         "a": "Corregir borde de volteo dúplex.",
-        "opts": null
+        "opts": [
+          "Posible tambor OPC dañado; solicitar revisión.",
+          "Corregir borde de volteo dúplex.",
+          "Higroscopicidad; almacenar papel protegido de humedad.",
+          "Opacidad insuficiente; papel más opaco."
+        ]
       },
       {
         "p": "200 copias con márgenes cortados.",
         "a": "Tirada de prueba y revisión de márgenes.",
-        "opts": null
+        "opts": [
+          "Higroscopicidad; almacenar papel protegido de humedad.",
+          "Opacidad insuficiente; papel más opaco.",
+          "Electricidad estática; revisar papel y ambiente.",
+          "Tirada de prueba y revisión de márgenes."
+        ]
       }
     ],
-    "kind": "manual",
-    "intro": "Identificad causa y solución de cada expediente."
+    "kind": "quiz",
+    "intro": "Analiza cada caso y selecciona la respuesta profesional más adecuada."
   },
   {
     "n": "El semáforo de seguridad",
@@ -399,17 +449,17 @@ const MISSIONS = [
         "p": "Soplar el tóner",
         "a": "Rojo",
         "opts": [
-          "Verde",
           "Amarillo",
-          "Rojo"
+          "Rojo",
+          "Verde"
         ]
       },
       {
         "p": "Desenchufar antes de limpieza autorizada",
         "a": "Verde",
         "opts": [
-          "Verde",
           "Amarillo",
+          "Verde",
           "Rojo"
         ]
       },
@@ -418,17 +468,17 @@ const MISSIONS = [
         "a": "Rojo",
         "opts": [
           "Verde",
-          "Amarillo",
-          "Rojo"
+          "Rojo",
+          "Amarillo"
         ]
       },
       {
         "p": "Flexionar rodillas y mantener espalda recta al levantar una carga manejable",
         "a": "Verde",
         "opts": [
+          "Rojo",
           "Verde",
-          "Amarillo",
-          "Rojo"
+          "Amarillo"
         ]
       },
       {
@@ -436,25 +486,25 @@ const MISSIONS = [
         "a": "Rojo",
         "opts": [
           "Verde",
-          "Amarillo",
-          "Rojo"
+          "Rojo",
+          "Amarillo"
         ]
       },
       {
         "p": "Copiar con tapa abierta",
         "a": "Rojo",
         "opts": [
-          "Verde",
           "Amarillo",
-          "Rojo"
+          "Rojo",
+          "Verde"
         ]
       },
       {
         "p": "Sala bien ventilada",
         "a": "Verde",
         "opts": [
-          "Verde",
           "Amarillo",
+          "Verde",
           "Rojo"
         ]
       },
@@ -471,17 +521,17 @@ const MISSIONS = [
         "p": "Retirar resguardo de guillotina",
         "a": "Rojo",
         "opts": [
-          "Verde",
+          "Rojo",
           "Amarillo",
-          "Rojo"
+          "Verde"
         ]
       },
       {
         "p": "Usar mando bimanual cuando está previsto",
         "a": "Verde",
         "opts": [
-          "Verde",
           "Amarillo",
+          "Verde",
           "Rojo"
         ]
       },
@@ -499,8 +549,8 @@ const MISSIONS = [
         "a": "Amarillo",
         "opts": [
           "Verde",
-          "Amarillo",
-          "Rojo"
+          "Rojo",
+          "Amarillo"
         ]
       },
       {
@@ -525,27 +575,27 @@ const MISSIONS = [
         "p": "Enfriar plastificado en plano",
         "a": "Verde",
         "opts": [
-          "Verde",
           "Amarillo",
-          "Rojo"
+          "Rojo",
+          "Verde"
         ]
       },
       {
         "p": "Manos cerca de cuchilla",
         "a": "Rojo",
         "opts": [
+          "Rojo",
           "Verde",
-          "Amarillo",
-          "Rojo"
+          "Amarillo"
         ]
       },
       {
         "p": "Guantes adecuados al sustituir consumibles",
         "a": "Verde",
         "opts": [
-          "Verde",
+          "Rojo",
           "Amarillo",
-          "Rojo"
+          "Verde"
         ]
       },
       {
@@ -553,16 +603,16 @@ const MISSIONS = [
         "a": "Rojo",
         "opts": [
           "Verde",
-          "Amarillo",
-          "Rojo"
+          "Rojo",
+          "Amarillo"
         ]
       },
       {
         "p": "500 manuales sin prueba",
         "a": "Rojo",
         "opts": [
-          "Verde",
           "Amarillo",
+          "Verde",
           "Rojo"
         ]
       },
@@ -571,8 +621,8 @@ const MISSIONS = [
         "a": "Rojo",
         "opts": [
           "Verde",
-          "Amarillo",
-          "Rojo"
+          "Rojo",
+          "Amarillo"
         ]
       }
     ],
@@ -586,139 +636,264 @@ const MISSIONS = [
       {
         "p": "Señor Ahorrador: 100 manuales de 30 páginas.",
         "a": "Dúplex, 15 hojas por manual, 1500 hojas, offset 80 g/m², prueba previa.",
-        "opts": null
+        "opts": [
+          "Canutillo plástico, reapertura.",
+          "Dúplex, 15 hojas por manual, 1500 hojas, offset 80 g/m², prueba previa.",
+          "71 % aproximadamente; verificar márgenes.",
+          "Inyección de tinta, soporte fotográfico compatible y resolución adecuada, hasta 1200 ppp según manual."
+        ]
       },
       {
         "p": "Señora Perfeccionista: fotografías espectaculares.",
         "a": "Inyección de tinta, soporte fotográfico compatible y resolución adecuada, hasta 1200 ppp según manual.",
-        "opts": null
+        "opts": [
+          "71 % aproximadamente; verificar márgenes.",
+          "Plastificado compatible, borde sellado primero si térmico, enfriar en plano.",
+          "Inyección de tinta, soporte fotográfico compatible y resolución adecuada, hasta 1200 ppp según manual.",
+          "Canutillo plástico, reapertura."
+        ]
       },
       {
         "p": "Señor Despistado: A3 a A4 sin cortes.",
         "a": "71 % aproximadamente; verificar márgenes.",
-        "opts": null
+        "opts": [
+          "Dúplex, 15 hojas por manual, 1500 hojas, offset 80 g/m², prueba previa.",
+          "71 % aproximadamente; verificar márgenes.",
+          "Inyección de tinta, soporte fotográfico compatible y resolución adecuada, hasta 1200 ppp según manual.",
+          "Canutillo plástico, reapertura."
+        ]
       },
       {
         "p": "Señora Cambios: añadir y retirar páginas.",
         "a": "Canutillo plástico, reapertura.",
-        "opts": null
+        "opts": [
+          "Inyección de tinta, soporte fotográfico compatible y resolución adecuada, hasta 1200 ppp según manual.",
+          "71 % aproximadamente; verificar márgenes.",
+          "Canutillo plástico, reapertura.",
+          "Plastificado compatible, borde sellado primero si térmico, enfriar en plano."
+        ]
       },
       {
         "p": "Señor Superviviente: carteles expuestos a humedad.",
         "a": "Plastificado compatible, borde sellado primero si térmico, enfriar en plano.",
-        "opts": null
+        "opts": [
+          "Dúplex, 15 hojas por manual, 1500 hojas, offset 80 g/m², prueba previa.",
+          "71 % aproximadamente; verificar márgenes.",
+          "Inyección de tinta, soporte fotográfico compatible y resolución adecuada, hasta 1200 ppp según manual.",
+          "Plastificado compatible, borde sellado primero si térmico, enfriar en plano."
+        ]
       }
     ],
-    "kind": "manual",
-    "intro": "Representad cliente y personal. Valorad solución, justificación y atención."
+    "kind": "quiz",
+    "intro": "Analiza cada caso y selecciona la respuesta profesional más adecuada."
   },
   {
     "n": "Tabú de oficina",
     "t": 15,
     "qs": [
       {
-        "p": "Prohibidas: Polvo, negro, impresora, cartucho",
+        "p": "Pistas: Polvo, negro, impresora, cartucho",
         "a": "Tóner",
-        "opts": null
+        "opts": [
+          "Fusor",
+          "Plastificadora",
+          "Tóner",
+          "Gramaje"
+        ]
       },
       {
-        "p": "Prohibidas: Calor, rodillos, temperatura, fijar",
+        "p": "Pistas: Calor, rodillos, temperatura, fijar",
         "a": "Fusor",
-        "opts": null
+        "opts": [
+          "Fusor",
+          "Opacidad",
+          "Ozono",
+          "Dúplex"
+        ]
       },
       {
-        "p": "Prohibidas: Doble, cara, reverso, imprimir",
+        "p": "Pistas: Doble, cara, reverso, imprimir",
         "a": "Dúplex",
-        "opts": null
+        "opts": [
+          "Dúplex",
+          "Reciclar",
+          "Guillotina",
+          "Canutillo"
+        ]
       },
       {
-        "p": "Prohibidas: Cortar, cuchilla, papel, palanca",
+        "p": "Pistas: Cortar, cuchilla, papel, palanca",
         "a": "Guillotina",
-        "opts": null
+        "opts": [
+          "Guillotina",
+          "Espiral",
+          "Alzado",
+          "Igualado"
+        ]
       },
       {
-        "p": "Prohibidas: Metal, girar, agujeros, encuadernar",
+        "p": "Pistas: Metal, girar, agujeros, encuadernar",
         "a": "Espiral",
-        "opts": null
+        "opts": [
+          "Higroscopicidad",
+          "Plastificadora",
+          "Gramaje",
+          "Espiral"
+        ]
       },
       {
-        "p": "Prohibidas: Plástico, calor, funda, proteger",
+        "p": "Pistas: Plástico, calor, funda, proteger",
         "a": "Plastificadora",
-        "opts": null
+        "opts": [
+          "Tirada de prueba",
+          "Opacidad",
+          "Plastificadora",
+          "Ozono"
+        ]
       },
       {
-        "p": "Prohibidas: Luz, transparencia, papel, reverso",
+        "p": "Pistas: Luz, transparencia, papel, reverso",
         "a": "Opacidad",
-        "opts": null
+        "opts": [
+          "Cizalla",
+          "Reciclar",
+          "Opacidad",
+          "Canutillo"
+        ]
       },
       {
-        "p": "Prohibidas: Basura, contenedor, residuos, medioambiente",
+        "p": "Pistas: Basura, contenedor, residuos, medioambiente",
         "a": "Reciclar",
-        "opts": null
+        "opts": [
+          "Tambor",
+          "Alzado",
+          "Igualado",
+          "Reciclar"
+        ]
       },
       {
-        "p": "Prohibidas: Orden, páginas, numeración, hojas",
+        "p": "Pistas: Orden, páginas, numeración, hojas",
         "a": "Alzado",
-        "opts": null
+        "opts": [
+          "Higroscopicidad",
+          "Alzado",
+          "Gramaje",
+          "Porosidad"
+        ]
       },
       {
-        "p": "Prohibidas: Peso, gramos, papel, metro",
+        "p": "Pistas: Peso, gramos, papel, metro",
         "a": "Gramaje",
-        "opts": null
+        "opts": [
+          "Wire-O",
+          "Tirada de prueba",
+          "Gramaje",
+          "Ozono"
+        ]
       },
       {
-        "p": "Prohibidas: Gas, oxígeno, ventilación, olor",
+        "p": "Pistas: Gas, oxígeno, ventilación, olor",
         "a": "Ozono",
-        "opts": null
+        "opts": [
+          "Ozono",
+          "Cizalla",
+          "Canutillo",
+          "Pisón"
+        ]
       },
       {
-        "p": "Prohibidas: Plástico, peine, encuadernación, agujeros",
+        "p": "Pistas: Plástico, peine, encuadernación, agujeros",
         "a": "Canutillo",
-        "opts": null
+        "opts": [
+          "Canutillo",
+          "Igualado",
+          "Tambor",
+          "Tóner"
+        ]
       },
       {
-        "p": "Prohibidas: Alinear, bordes, hojas, golpes",
+        "p": "Pistas: Alinear, bordes, hojas, golpes",
         "a": "Igualado",
-        "opts": null
+        "opts": [
+          "Higroscopicidad",
+          "Porosidad",
+          "Igualado",
+          "Fusor"
+        ]
       },
       {
-        "p": "Prohibidas: Humedad, absorber, agua, atasco",
+        "p": "Pistas: Humedad, absorber, agua, atasco",
         "a": "Higroscopicidad",
-        "opts": null
+        "opts": [
+          "Tirada de prueba",
+          "Higroscopicidad",
+          "Dúplex",
+          "Wire-O"
+        ]
       },
       {
-        "p": "Prohibidas: Ejemplar, comprobar, copias, antes",
+        "p": "Pistas: Ejemplar, comprobar, copias, antes",
         "a": "Tirada de prueba",
-        "opts": null
+        "opts": [
+          "Tirada de prueba",
+          "Cizalla",
+          "Guillotina",
+          "Pisón"
+        ]
       },
       {
-        "p": "Prohibidas: Corte, cuchilla, rodillo, fotografía",
+        "p": "Pistas: Corte, cuchilla, rodillo, fotografía",
         "a": "Cizalla",
-        "opts": null
+        "opts": [
+          "Tambor",
+          "Tóner",
+          "Cizalla",
+          "Espiral"
+        ]
       },
       {
-        "p": "Prohibidas: Cilindro, láser, tóner, fotosensible",
+        "p": "Pistas: Cilindro, láser, tóner, fotosensible",
         "a": "Tambor",
-        "opts": null
+        "opts": [
+          "Tambor",
+          "Plastificadora",
+          "Porosidad",
+          "Fusor"
+        ]
       },
       {
-        "p": "Prohibidas: Poros, absorción, tinta, fibras",
+        "p": "Pistas: Poros, absorción, tinta, fibras",
         "a": "Porosidad",
-        "opts": null
+        "opts": [
+          "Opacidad",
+          "Porosidad",
+          "Dúplex",
+          "Wire-O"
+        ]
       },
       {
-        "p": "Prohibidas: Anilla, metal, doble, encuadernación",
+        "p": "Pistas: Anilla, metal, doble, encuadernación",
         "a": "Wire-O",
-        "opts": null
+        "opts": [
+          "Pisón",
+          "Guillotina",
+          "Reciclar",
+          "Wire-O"
+        ]
       },
       {
-        "p": "Prohibidas: Presión, guillotina, sujetar, taco",
+        "p": "Pistas: Presión, guillotina, sujetar, taco",
         "a": "Pisón",
-        "opts": null
+        "opts": [
+          "Tóner",
+          "Espiral",
+          "Pisón",
+          "Alzado"
+        ]
       }
     ],
-    "kind": "tabu",
-    "intro": "45 segundos por tarjeta. Alternad explicación y mímica. El docente valida."
+    "kind": "quiz",
+    "intro": "Tabú inverso: identifica el concepto a partir de las palabras que no se podían pronunciar."
   },
   {
     "n": "La fábrica de documentos",
@@ -727,31 +902,56 @@ const MISSIONS = [
       {
         "p": "A: 120 manuales de 40 páginas dúplex, portada, contraportada y espiral. Calculad hojas por manual, total, paquetes de 500 y accesorios.",
         "a": "20; 2400; 5 paquetes; 120 portadas, 120 contraportadas, 120 espirales.",
-        "opts": null
+        "opts": [
+          "20; 2400; 4 paquetes; 60 de cada accesorio.",
+          "40; 4800; 10 paquetes; 120 de cada accesorio.",
+          "20; 2400; 5 paquetes; 120 portadas, 120 contraportadas, 120 espirales.",
+          "20; 1200; 3 paquetes; 240 de cada accesorio."
+        ]
       },
       {
         "p": "B: 200 informes de 24 páginas. Hojas a una cara, dúplex, ahorro y porcentaje.",
         "a": "4800; 2400; 2400; 50 %.",
-        "opts": null
+        "opts": [
+          "4800; 2400; 2400; 25 %.",
+          "2400; 1200; 1200; 50 %.",
+          "4800; 4800; 0; 0 %.",
+          "4800; 2400; 2400; 50 %."
+        ]
       },
       {
         "p": "C: 600 A4, dos por pliego A3. Pliegos sin y con 5 % merma.",
         "a": "300; 315.",
-        "opts": null
+        "opts": [
+          "150; 158.",
+          "300; 305.",
+          "600; 630.",
+          "300; 315."
+        ]
       },
       {
         "p": "D: 75 expedientes de 60 páginas dúplex. Hojas, 5 % merma y paquetes.",
         "a": "2250; 113 adicionales; 2363 total; 5 paquetes.",
-        "opts": null
+        "opts": [
+          "2250; 113 adicionales; 2363 total; 5 paquetes.",
+          "2250; 112 adicionales; 2362 total; 4 paquetes.",
+          "4500; 225 adicionales; 4725 total; 10 paquetes.",
+          "2250; 225 adicionales; 2475 total; 5 paquetes."
+        ]
       },
       {
         "p": "E: 1200 caras a 120 caras/minuto, preparación 5 min. Tiempo de impresión y total.",
         "a": "10 minutos; 15 minutos.",
-        "opts": null
+        "opts": [
+          "20 minutos; 25 minutos.",
+          "10 minutos; 10 minutos.",
+          "5 minutos; 10 minutos.",
+          "10 minutos; 15 minutos."
+        ]
       }
     ],
-    "kind": "manual",
-    "intro": "Mostrad las operaciones. Redondead las necesidades de compra hacia arriba."
+    "kind": "quiz",
+    "intro": "Haz las operaciones en papel y elige el resultado. Redondea las necesidades de compra hacia arriba."
   },
   {
     "n": "El encuadernador loco",
@@ -761,42 +961,42 @@ const MISSIONS = [
         "p": "Cuaderno con muelle continuo y giro 360°",
         "a": "Espiral metálica",
         "opts": [
-          "Espiral metálica",
+          "Grapado",
           "Canutillo plástico",
-          "Wire-O",
-          "Encuadernación térmica",
           "Grapado a caballete",
-          "Plastificado",
+          "Encuadernación térmica",
+          "Espiral metálica",
           "Plastificado en frío",
-          "Grapado"
+          "Plastificado",
+          "Wire-O"
         ]
       },
       {
         "p": "Dossier con cambios de hojas",
         "a": "Canutillo plástico",
         "opts": [
-          "Espiral metálica",
           "Canutillo plástico",
-          "Wire-O",
-          "Encuadernación térmica",
-          "Grapado a caballete",
           "Plastificado",
+          "Grapado",
+          "Espiral metálica",
           "Plastificado en frío",
-          "Grapado"
+          "Encuadernación térmica",
+          "Wire-O",
+          "Grapado a caballete"
         ]
       },
       {
         "p": "Agenda con doble anilla",
         "a": "Wire-O",
         "opts": [
-          "Espiral metálica",
-          "Canutillo plástico",
           "Wire-O",
-          "Encuadernación térmica",
+          "Grapado",
+          "Canutillo plástico",
           "Grapado a caballete",
           "Plastificado",
+          "Encuadernación térmica",
           "Plastificado en frío",
-          "Grapado"
+          "Espiral metálica"
         ]
       },
       {
@@ -804,97 +1004,97 @@ const MISSIONS = [
         "a": "Encuadernación térmica",
         "opts": [
           "Espiral metálica",
+          "Grapado a caballete",
+          "Plastificado en frío",
           "Canutillo plástico",
+          "Grapado",
           "Wire-O",
           "Encuadernación térmica",
-          "Grapado a caballete",
-          "Plastificado",
-          "Plastificado en frío",
-          "Grapado"
+          "Plastificado"
         ]
       },
       {
         "p": "Folleto unido por pliegue central",
         "a": "Grapado a caballete",
         "opts": [
-          "Espiral metálica",
-          "Canutillo plástico",
           "Wire-O",
-          "Encuadernación térmica",
-          "Grapado a caballete",
-          "Plastificado",
           "Plastificado en frío",
-          "Grapado"
+          "Espiral metálica",
+          "Grapado a caballete",
+          "Encuadernación térmica",
+          "Plastificado",
+          "Grapado",
+          "Canutillo plástico"
         ]
       },
       {
         "p": "Cartel protegido de humedad",
         "a": "Plastificado",
         "opts": [
-          "Espiral metálica",
-          "Canutillo plástico",
-          "Wire-O",
-          "Encuadernación térmica",
+          "Grapado",
           "Grapado a caballete",
-          "Plastificado",
           "Plastificado en frío",
-          "Grapado"
+          "Plastificado",
+          "Encuadernación térmica",
+          "Espiral metálica",
+          "Wire-O",
+          "Canutillo plástico"
         ]
       },
       {
         "p": "Fotografía termosensible",
         "a": "Plastificado en frío",
         "opts": [
+          "Grapado a caballete",
+          "Encuadernación térmica",
+          "Plastificado",
           "Espiral metálica",
           "Canutillo plástico",
+          "Grapado",
           "Wire-O",
-          "Encuadernación térmica",
-          "Grapado a caballete",
-          "Plastificado",
-          "Plastificado en frío",
-          "Grapado"
+          "Plastificado en frío"
         ]
       },
       {
         "p": "Manual con muelle continuo y volteo completo",
         "a": "Espiral metálica",
         "opts": [
-          "Espiral metálica",
           "Canutillo plástico",
-          "Wire-O",
-          "Encuadernación térmica",
-          "Grapado a caballete",
-          "Plastificado",
           "Plastificado en frío",
-          "Grapado"
+          "Encuadernación térmica",
+          "Wire-O",
+          "Grapado",
+          "Grapado a caballete",
+          "Espiral metálica",
+          "Plastificado"
         ]
       },
       {
         "p": "Documento breve con unión metálica rápida",
         "a": "Grapado",
         "opts": [
-          "Espiral metálica",
           "Canutillo plástico",
-          "Wire-O",
-          "Encuadernación térmica",
+          "Espiral metálica",
           "Grapado a caballete",
           "Plastificado",
           "Plastificado en frío",
-          "Grapado"
+          "Grapado",
+          "Encuadernación térmica",
+          "Wire-O"
         ]
       },
       {
         "p": "Informe profesional con doble anilla",
         "a": "Wire-O",
         "opts": [
-          "Espiral metálica",
+          "Plastificado",
           "Canutillo plástico",
           "Wire-O",
-          "Encuadernación térmica",
-          "Grapado a caballete",
-          "Plastificado",
+          "Espiral metálica",
           "Plastificado en frío",
-          "Grapado"
+          "Grapado",
+          "Grapado a caballete",
+          "Encuadernación térmica"
         ]
       }
     ],
@@ -911,13 +1111,18 @@ const MISSIONS = [
         "opts": null
       },
       {
-        "p": "Ordenad físicamente doce hojas numeradas, detectad faltantes y duplicados, igualad y simulad encuadernación.",
-        "a": "Comprobar secuencia, cubiertas, alineación y simulación segura.",
-        "opts": null
+        "p": "En un dossier de 12 páginas encuentras esta secuencia: 1, 2, 3, 4, 5, 5, 7, 8, 9, 10, 11, 12. ¿Qué debes hacer antes de encuadernar?",
+        "a": "Retirar el 5 duplicado, recuperar el 6 y comprobar orden, cubiertas y alineación.",
+        "opts": [
+          "Eliminar las dos páginas 5.",
+          "Perforar primero y comprobar después.",
+          "Retirar el 5 duplicado, recuperar el 6 y comprobar orden, cubiertas y alineación.",
+          "Encuadernar: hay 12 hojas."
+        ]
       }
     ],
     "kind": "order",
-    "intro": "La secuencia vale 60 puntos y la demostración 40."
+    "intro": "Ordena las fases (60 puntos) y resuelve el expediente de páginas (40 puntos)."
   },
   {
     "n": "Inspectores de calidad",
@@ -926,56 +1131,106 @@ const MISSIONS = [
       {
         "p": "A. Agujeros invaden texto",
         "a": "Rechazar; perforado, ajustar topes y margen.",
-        "opts": null
+        "opts": [
+          "Rechazar; inserción, diámetro adecuado.",
+          "Rechazar; perforado, ajustar topes y margen.",
+          "Rechazar; revisar funda, temperatura y limpieza.",
+          "Rechazar; revisar guías y escuadra."
+        ]
       },
       {
         "p": "B. Espiral pequeña",
         "a": "Rechazar; inserción, diámetro adecuado.",
-        "opts": null
+        "opts": [
+          "Rechazar; revisar funda, temperatura y limpieza.",
+          "Rechazar; revisar guías y escuadra.",
+          "Rechazar; revisar alzado.",
+          "Rechazar; inserción, diámetro adecuado."
+        ]
       },
       {
         "p": "C. Burbujas y arrugas",
         "a": "Rechazar; revisar funda, temperatura y limpieza.",
-        "opts": null
+        "opts": [
+          "Rechazar; revisar alzado.",
+          "Rechazar; alzado y numeración.",
+          "Rechazar; revisar funda, temperatura y limpieza.",
+          "Rechazar; revisar guías y escuadra."
+        ]
       },
       {
         "p": "D. Corte irregular",
         "a": "Rechazar; revisar guías y escuadra.",
-        "opts": null
+        "opts": [
+          "Rechazar; alzado y numeración.",
+          "Rechazar; revisar alzado.",
+          "Rechazar; revisar guías y escuadra.",
+          "Rechazar; inserción y cierre."
+        ]
       },
       {
         "p": "E. Páginas duplicadas",
         "a": "Rechazar; revisar alzado.",
-        "opts": null
+        "opts": [
+          "Rechazar; remate correcto.",
+          "Rechazar; revisar alzado.",
+          "Rechazar; alzado y numeración.",
+          "Rechazar; inserción y cierre."
+        ]
       },
       {
         "p": "F. Páginas ausentes",
         "a": "Rechazar; alzado y numeración.",
-        "opts": null
+        "opts": [
+          "Rechazar; alzado y numeración.",
+          "Rechazar; remate correcto.",
+          "Rechazar; borde de volteo.",
+          "Rechazar; inserción y cierre."
+        ]
       },
       {
         "p": "G. Hojas sueltas",
         "a": "Rechazar; inserción y cierre.",
-        "opts": null
+        "opts": [
+          "Rechazar; remate correcto.",
+          "Rechazar; borde de volteo.",
+          "Rechazar; inserción y cierre.",
+          "Rechazar; ajustar parámetros y prueba."
+        ]
       },
       {
         "p": "H. Extremos metálicos sin doblar",
         "a": "Rechazar; remate correcto.",
-        "opts": null
+        "opts": [
+          "Rechazar; remate correcto.",
+          "Rechazar; revisar funda, temperatura y limpieza.",
+          "Rechazar; inserción, diámetro adecuado.",
+          "Rechazar; perforado, ajustar topes y margen."
+        ]
       },
       {
         "p": "I. Reversos invertidos",
         "a": "Rechazar; borde de volteo.",
-        "opts": null
+        "opts": [
+          "Rechazar; revisar funda, temperatura y limpieza.",
+          "Rechazar; inserción, diámetro adecuado.",
+          "Rechazar; revisar guías y escuadra.",
+          "Rechazar; borde de volteo."
+        ]
       },
       {
         "p": "J. Densidad desigual",
         "a": "Rechazar; ajustar parámetros y prueba.",
-        "opts": null
+        "opts": [
+          "Rechazar; revisar alzado.",
+          "Rechazar; ajustar parámetros y prueba.",
+          "Rechazar; revisar funda, temperatura y limpieza.",
+          "Rechazar; revisar guías y escuadra."
+        ]
       }
     ],
-    "kind": "manual",
-    "intro": "Redactad defecto, fase y medida correctora."
+    "kind": "quiz",
+    "intro": "Analiza cada caso y selecciona la respuesta profesional más adecuada."
   },
   {
     "n": "La patrulla ecológica",
@@ -994,17 +1249,17 @@ const MISSIONS = [
         "p": "Folios usados para notas sin datos confidenciales",
         "a": "Reutilizar",
         "opts": [
-          "Reducir",
+          "Reciclar",
           "Reutilizar",
-          "Reciclar"
+          "Reducir"
         ]
       },
       {
         "p": "Cartón limpio al azul",
         "a": "Reciclar",
         "opts": [
-          "Reducir",
           "Reutilizar",
+          "Reducir",
           "Reciclar"
         ]
       },
@@ -1030,17 +1285,17 @@ const MISSIONS = [
         "p": "Modo economizador",
         "a": "Reducir",
         "opts": [
-          "Reducir",
+          "Reciclar",
           "Reutilizar",
-          "Reciclar"
+          "Reducir"
         ]
       },
       {
         "p": "Separar envases de plástico",
         "a": "Reciclar",
         "opts": [
-          "Reducir",
           "Reutilizar",
+          "Reducir",
           "Reciclar"
         ]
       },
@@ -1048,8 +1303,8 @@ const MISSIONS = [
         "p": "Evitar imprimir correos",
         "a": "Reducir",
         "opts": [
-          "Reducir",
           "Reutilizar",
+          "Reducir",
           "Reciclar"
         ]
       },
@@ -1073,57 +1328,107 @@ const MISSIONS = [
     "qs": [
       {
         "p": "Formatos: medidas A4",
-        "a": "210 × 297 mm|210 x 297|210 x 297 mm",
-        "opts": null
+        "a": "210 × 297 mm",
+        "opts": [
+          "210 × 297 mm",
+          "297 × 420 mm",
+          "148 × 210 mm",
+          "841 × 1189 mm"
+        ]
       },
       {
         "p": "Temperaturas: fusor según manual",
-        "a": "180-200 °C|180-200|180 a 200",
-        "opts": null
+        "a": "180-200 °C",
+        "opts": [
+          "50–70 °C",
+          "180-200 °C",
+          "400–500 °C",
+          "20–25 °C"
+        ]
       },
       {
         "p": "Papel: significado g/m²",
         "a": "Gramos por metro cuadrado",
-        "opts": null
+        "opts": [
+          "Gramos por milímetro",
+          "Grosor en milímetros",
+          "Gramos por metro cuadrado",
+          "Gramos por hoja"
+        ]
       },
       {
         "p": "Seguridad: función mando bimanual",
         "a": "Mantener manos fuera de zona de corte mediante dos pulsadores simultáneos.",
-        "opts": null
+        "opts": [
+          "Aumentar velocidad de corte",
+          "Sujetar papel con ambas manos",
+          "Desactivar el resguardo",
+          "Mantener manos fuera de zona de corte mediante dos pulsadores simultáneos."
+        ]
       },
       {
         "p": "Calidad: finalidad tirada de prueba",
         "a": "Detectar defectos antes de producción masiva.",
-        "opts": null
+        "opts": [
+          "Detectar defectos antes de producción masiva.",
+          "Aumentar número de copias",
+          "Evitar toda revisión posterior",
+          "Medir el peso del papel"
+        ]
       },
       {
         "p": "Impresión: CMYK",
         "a": "Cian, magenta, amarillo y negro",
-        "opts": null
+        "opts": [
+          "Cian, marrón, amarillo y blanco",
+          "Cian, magenta, amarillo y negro",
+          "Color, magenta, azul y negro",
+          "Cian, magenta, azul y blanco"
+        ]
       },
       {
         "p": "Resolución: textos corrientes",
-        "a": "300 ppp|300",
-        "opts": null
+        "a": "300 ppp",
+        "opts": [
+          "72 ppp",
+          "150 ppp",
+          "300 ppp",
+          "1200 ppp"
+        ]
       },
       {
         "p": "Maquinaria: cizalla de rodillo frente a guillotina",
         "a": "Cizalla: precisión y pocas hojas; guillotina: tacos gruesos según capacidad.",
-        "opts": null
+        "opts": [
+          "Ambas sirven solo para una hoja",
+          "La cizalla corta tacos gruesos y la guillotina solo fotos",
+          "No hay diferencia de capacidad",
+          "Cizalla: precisión y pocas hojas; guillotina: tacos gruesos según capacidad."
+        ]
       },
       {
         "p": "Medioambiente: 3R",
         "a": "Reducir, reutilizar y reciclar",
-        "opts": null
+        "opts": [
+          "Reducir, reutilizar y reciclar",
+          "Reparar, retirar, reemplazar",
+          "Reducir, romper, retirar",
+          "Revisar, registrar, repartir"
+        ]
       },
       {
         "p": "Encuadernación: alicates especiales",
         "a": "Cortar y doblar extremos de la espiral hacia dentro.",
-        "opts": null
+        "opts": [
+          "Perforar las hojas",
+          "Cortar y doblar extremos de la espiral hacia dentro.",
+          "Medir el gramaje",
+          "Ajustar contraste"
+        ]
       }
     ],
     "kind": "auction",
-    "intro": "Empezáis con 100 € ficticios. Apostad 5 o 10 antes de ver la pregunta. El docente valida. Saldo final / 2 = puntos."
+    "intro": "Apuesta 5 o 10 euros ficticios antes de ver cada pregunta. El saldo final dividido entre dos son tus puntos."
   },
   {
     "n": "El juicio de la oficina",
@@ -1132,31 +1437,56 @@ const MISSIONS = [
       {
         "p": "500 impresiones con márgenes erróneos",
         "a": "Tirada de prueba, revisión de márgenes y ahorro.",
-        "opts": null
+        "opts": [
+          "Detener trabajo y mantener resguardos.",
+          "Gestión autorizada según procedimiento.",
+          "Tirada de prueba, revisión de márgenes y ahorro.",
+          "Alzado, diámetro y remate."
+        ]
       },
       {
         "p": "Retirada del resguardo de guillotina",
         "a": "Detener trabajo y mantener resguardos.",
-        "opts": null
+        "opts": [
+          "Detener trabajo y mantener resguardos.",
+          "Detener, enfriar y mantenimiento autorizado sin soplar.",
+          "Gestión autorizada según procedimiento.",
+          "Alzado, diámetro y remate."
+        ]
       },
       {
         "p": "Cartuchos al contenedor azul",
         "a": "Gestión autorizada según procedimiento.",
-        "opts": null
+        "opts": [
+          "Tirada de prueba, revisión de márgenes y ahorro.",
+          "Gestión autorizada según procedimiento.",
+          "Detener trabajo y mantener resguardos.",
+          "Alzado, diámetro y remate."
+        ]
       },
       {
         "p": "Manuales desordenados y espiral pequeña con extremos peligrosos",
         "a": "Alzado, diámetro y remate.",
-        "opts": null
+        "opts": [
+          "Alzado, diámetro y remate.",
+          "Detener trabajo y mantener resguardos.",
+          "Gestión autorizada según procedimiento.",
+          "Detener, enfriar y mantenimiento autorizado sin soplar."
+        ]
       },
       {
         "p": "Abrir impresora caliente y soplar tóner",
         "a": "Detener, enfriar y mantenimiento autorizado sin soplar.",
-        "opts": null
+        "opts": [
+          "Tirada de prueba, revisión de márgenes y ahorro.",
+          "Detener, enfriar y mantenimiento autorizado sin soplar.",
+          "Detener trabajo y mantener resguardos.",
+          "Gestión autorizada según procedimiento."
+        ]
       }
     ],
-    "kind": "trial",
-    "intro": "Elegid un caso. Juez, fiscal, defensa y testigo. Rúbrica: errores 30, técnica 30, mejora 20, creatividad 20."
+    "kind": "quiz",
+    "intro": "Analiza cada caso y selecciona la respuesta profesional más adecuada."
   },
   {
     "n": "El gran escape room final",
